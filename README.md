@@ -39,19 +39,19 @@ sent as `Authorization: Bearer <api-key>`.
 
 ## Official MCP Registry
 
-This repository publishes `io.github.ambriel-io/compliance` to the
+This repository publishes `io.ambriel/compliance` to the
 [official MCP Registry](https://registry.modelcontextprotocol.io/).
 
 ```bash
-curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.ambriel-io/compliance"
+curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.ambriel/compliance"
 ```
 
 ## Publishing
 
 `server.json` at the repository root is the registry source of truth. Make a
 metadata change and bump `version`, then push to `main`. The
-`.github/workflows/publish-mcp.yml` workflow authenticates with GitHub Actions
-OIDC and publishes to the registry automatically. Changes to `server.json` can
+`.github/workflows/publish-mcp.yml` workflow authenticates with DNS-based domain
+verification for `ambriel.io` and publishes to the registry automatically. Changes to `server.json` can
 also be triggered manually from the Actions tab.
 
 To validate locally:

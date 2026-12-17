@@ -11,7 +11,6 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     permissions:
-      id-token: write
       contents: read
     env:
       MCP_PUBLISHER_VERSION: v1.8.34
@@ -41,7 +40,9 @@ jobs:
           rm -f "$archive" "$archive.sigstore.json"
 
       - name: Authenticate to MCP Registry
-        run: ./mcp-publisher login github-oidc
+        env:
+          MCP_PRIVATE_KEY: ${{ secrets.MCP_PRIVATE_KEY }}
+        run: ./mcp-publisher login dns --domain ambriel.io
 
       - name: Publish server to MCP Registry
         run: ./mcp-publisher publish server.json
