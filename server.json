@@ -3,7 +3,7 @@
   "name": "io.ambriel/compliance",
   "title": "Ambriel Compliance",
   "description": "Compliance intelligence MCP server for AML, KYB, KYC, fraud, and identity verification.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://ambriel.io",
   "remotes": [
     {
