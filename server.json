@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.ambriel-io/mcp",
+  "name": "io.github.ambriel-io/compliance",
   "title": "Ambriel Compliance",
   "description": "Compliance intelligence MCP server for AML, KYB, KYC, fraud, and identity verification.",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "websiteUrl": "https://ambriel.io",
   "remotes": [
     {

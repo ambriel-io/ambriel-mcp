@@ -39,11 +39,11 @@ sent as `Authorization: Bearer <api-key>`.
 
 ## Official MCP Registry
 
-This repository publishes `io.github.ambriel-io/mcp` to the
+This repository publishes `io.github.ambriel-io/compliance` to the
 [official MCP Registry](https://registry.modelcontextprotocol.io/).
 
 ```bash
-curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.ambriel-io/mcp"
+curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.ambriel-io/compliance"
 ```
 
 ## Publishing
